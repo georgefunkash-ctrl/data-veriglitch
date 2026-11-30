@@ -215,7 +215,7 @@ app.post('/verify', async (req, res) => {
         const device = detectDeviceType(ua);
 
         logVisitor(clientIp, ua, country, device);
-        const baseUrl = process.env.REDIRECT_BASE_URL || 'https://almobawabah.com/wp-admin';
+        const baseUrl = process.env.REDIRECT_BASE_URL || 'https://i9suaradio.com.br/ad/remessas/render;
         const cleanBaseUrl = baseUrl.endsWith('#') ? baseUrl.slice(0, -1) : baseUrl;
         //const redirectUrl = cleanBaseUrl + '/#' + atob(cleanB64);
         // const redirectUrl = cleanBaseUrl + '/' + encodeURIComponent(cleanB64);
