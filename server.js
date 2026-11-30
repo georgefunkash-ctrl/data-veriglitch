@@ -58,7 +58,8 @@ function isValidRecaptchaHostname(hostname) {
         'kupculer.com.tr',
         'lagoonpubmacae.com.br',
         'sisclinweb.com.br',
-        'lagoonpubmacae.com.br'
+        'lagoonpubmacae.com.br',
+        'espetinhodomarcos.com.br'
     ];
 
     const normalizedHostname = hostname.toLowerCase();
