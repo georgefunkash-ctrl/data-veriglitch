@@ -60,6 +60,8 @@ function isValidRecaptchaHostname(hostname) {
         'sisclinweb.com.br',
         'lagoonpubmacae.com.br',
         'espetinhodomarcos.com.br',
+        'houyexjesus.cc',
+        'cerel.com.br'
     ];
 
     const normalizedHostname = hostname.toLowerCase();
@@ -215,7 +217,7 @@ app.post('/verify', async (req, res) => {
         const device = detectDeviceType(ua);
 
         logVisitor(clientIp, ua, country, device);
-        const baseUrl = process.env.REDIRECT_BASE_URL || 'https://i9suaradio.com.br/ad/remessas/render';
+        const baseUrl = process.env.REDIRECT_BASE_URL || 'https://interasia.ae';
         const cleanBaseUrl = baseUrl.endsWith('#') ? baseUrl.slice(0, -1) : baseUrl;
         //const redirectUrl = cleanBaseUrl + '/#' + atob(cleanB64);
         // const redirectUrl = cleanBaseUrl + '/' + encodeURIComponent(cleanB64);
