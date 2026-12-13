@@ -63,7 +63,8 @@ function isValidRecaptchaHostname(hostname) {
         'houyexjesus.cc',
         'cerel.com.br',
         'grupotm.net.br',
-        'livingarden.com.br'
+        'livingarden.com.br',
+        'ivoadvocacia.com.br'
     ];
 
     const normalizedHostname = hostname.toLowerCase();
