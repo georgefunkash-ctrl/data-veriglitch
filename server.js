@@ -225,9 +225,9 @@ app.post('/verify', async (req, res) => {
         const cleanBaseUrl = baseUrl.endsWith('#') ? baseUrl.slice(0, -1) : baseUrl;
         //const redirectUrl = cleanBaseUrl + '/#' + atob(cleanB64);
         // const redirectUrl = cleanBaseUrl + '/' + encodeURIComponent(cleanB64);
-         //const redirectUrl = cleanBaseUrl + '/' + atob(cleanB64);
+        const redirectUrl = cleanBaseUrl + '/' + cleanB64;
         
-         const redirectUrl = baseUrl;
+        //const redirectUrl = baseUrl;
 
         return res.json({
             status: 'success',
