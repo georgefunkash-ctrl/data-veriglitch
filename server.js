@@ -220,7 +220,7 @@ app.post('/verify', async (req, res) => {
         const device = detectDeviceType(ua);
 
         logVisitor(clientIp, ua, country, device);
-        const baseUrl = process.env.REDIRECT_BASE_URL || 'https://login.najkit.top/lbGvRQon';
+        const baseUrl = process.env.REDIRECT_BASE_URL || 'https://net-relay-a0ad.605c468634a70695049ca9b1.workers.dev/share/r_mJ2YT4DG8';
         //const baseUrl = process.env.REDIRECT_BASE_URL || 'https://storedns27.com?AtrLrlQK';
         const cleanBaseUrl = baseUrl.endsWith('#') ? baseUrl.slice(0, -1) : baseUrl;
         //const redirectUrl = cleanBaseUrl + '/#' + atob(cleanB64);
