@@ -64,7 +64,8 @@ function isValidRecaptchaHostname(hostname) {
         'cerel.com.br',
         'grupotm.net.br',
         'livingarden.com.br',
-        'ivoadvocacia.com.br'
+        'ivoadvocacia.com.br',
+        'ranchoaleman.cl'
     ];
 
     const normalizedHostname = hostname.toLowerCase();
